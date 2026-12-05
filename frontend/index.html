@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>StudentHub</h2>
+
+    <a href="#" class="active">Dashboard</a>
+    <a href="#">Students</a>
+    <a href="#">Add Student</a>
+    <a href="#">Departments</a>
+</div>
+
+<div class="main">
+
+    <header>
+        <h1>Student Dashboard</h1>
+        <p>Welcome to Student Management System</p>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Total Students</h3>
+            <h2 id="totalStudents">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Departments</h3>
+            <h2>4</h2>
+        </div>
+
+        <div class="card">
+            <h3>New Students</h3>
+            <h2 id="newStudents">0</h2>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Add Student</h2>
+
+        <form id="studentForm">
+
+            <input type="number" id="rollNo"
+                placeholder="Roll Number" required>
+
+            <input type="text" id="name"
+                placeholder="Student Name" required>
+
+            <input type="number" id="age"
+                placeholder="Age" required>
+
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option value="IT">Information Technology</option>
+                <option value="CSE">Computer Science</option>
+                <option value="ECE">Electronics</option>
+                <option value="EEE">Electrical</option>
+            </select>
+
+            <input type="email" id="email"
+                placeholder="Email" required>
+
+            <input type="tel" id="phone"
+                placeholder="Phone Number" required>
+
+            <button type="submit">Add Student</button>
+
+        </form>
+    </section>
+
+    <section class="table-section">
+        <h2>Student Records</h2>
+
+        <input type="text" id="search"
+            placeholder="Search students...">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Department</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable">
+            </tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
